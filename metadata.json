@@ -1,0 +1,6 @@
+{
+  "name": "LAN Chat",
+  "description": "Local-area desktop messaging, file sharing, and 1-to-1 voice/video calling built with Electron, React (JS), Spring Boot, and SQLite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
